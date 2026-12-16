@@ -2,6 +2,10 @@
 body{
 	background-color: rgb(204, 204, 204);
 }
+
+li{
+	list-style:none;
+}
 h1,h2{
 	text-align:center;
 }
